@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AUREX Clarity AI | Human–AI Operating System</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Lexend:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            gold: '#D4AF37',
+                            goldLight: '#F5E6BE',
+                            black: '#050505',
+                            charcoal: '#0F0F0F',
+                            slate: '#1A1A1A'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Lexend', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #050505;
+            color: #FFFFFF;
+            font-family: 'Inter', sans-serif;
+        }
+        .gold-gradient-text {
+            background: linear-gradient(to right, #D4AF37, #F5E6BE, #D4AF37);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .glass-panel {
+            background: rgba(15, 15, 15, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(212, 175, 55, 0.1);
+        }
+        .hero-glow {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 80vw;
+            height: 80vh;
+            background: radial-gradient(circle, rgba(212, 175, 55, 0.05) 0%, transparent 70%);
+            z-index: -1;
+        }
+        .hhi-line {
+            stroke-dasharray: 5;
+            animation: dash 20s linear infinite;
+        }
+        @keyframes dash {
+            to { stroke-dashoffset: -1000; }
+        }
+        .floating-btn {
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5), 0 0 10px rgba(212, 175, 55, 0.2);
+        }
+    </style>
+</head>
+<body class="selection:bg-brand-gold selection:text-black">
+
+    <!-- Header -->
+    <header class="fixed top-0 w-full z-50 glass-panel py-4">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <img src="1000315436.jpg" alt="AUREX Icon" class="h-10 w-10 rounded-md object-cover border border-brand-gold/30">
+                <img src="1000315433.png" alt="AUREX Logo" class="h-8 hidden md:block">
+            </div>
+            <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-gray-400">
+                <a href="#about" class="hover:text-brand-gold transition">What is AUREX</a>
+                <a href="#logic" class="hover:text-brand-gold transition">The HHI Loop</a>
+                <a href="#capabilities" class="hover:text-brand-gold transition">Capabilities</a>
+                <a href="#roadmap" class="hover:text-brand-gold transition">Roadmap</a>
+            </nav>
+            <div>
+                <a href="tel:+919550429016" class="bg-brand-gold text-black px-6 py-2.5 rounded-full font-bold text-sm hover:bg-brand-goldLight transition duration-300">
+                    Get Access
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center pt-24 overflow-hidden">
+        <div class="hero-glow"></div>
+        <div class="container mx-auto px-6 text-center z-10">
+            <p class="text-brand-gold font-medium tracking-[0.3em] uppercase mb-6 text-sm">Human–AI Operating System</p>
+            <h1 class="text-5xl md:text-7xl lg:text-8xl font-display font-bold mb-8 leading-tight">
+                Achieve Absolute <br>
+                <span class="gold-gradient-text">Cognitive Clarity</span>
+            </h1>
+            <p class="max-w-2xl mx-auto text-gray-400 text-lg md:text-xl mb-12 leading-relaxed">
+                AUREX is a foundational OS that augments human thinking, memory, and execution. 
+                Built for those who demand precision in a world of noise.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-6">
+                <a href="#about" class="bg-brand-gold text-black px-10 py-4 rounded-full font-bold text-lg hover:scale-105 transition transform duration-300">
+                    Enter the OS
+                </a>
+                <a href="https://wa.me/919550429016" target="_blank" class="border border-brand-gold/30 text-white px-10 py-4 rounded-full font-medium text-lg hover:bg-brand-gold/10 transition duration-300">
+                    Contact Strategy
+                </a>
+            </div>
+        </div>
+        
+        <!-- Abstract UI Shape -->
+        <div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-full max-w-5xl px-6 opacity-40">
+            <div class="h-[200px] border-x border-t border-brand-gold/20 rounded-t-[100px] relative">
+                <div class="absolute top-0 left-1/2 -translate-x-1/2 w-px h-full bg-gradient-to-b from-brand-gold/40 to-transparent"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What is AUREX Section -->
+    <section id="about" class="py-24 bg-brand-charcoal">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="text-3xl md:text-5xl font-display font-bold mb-10">A Unified Intelligence Layer</h2>
+                <div class="grid md:grid-cols-2 gap-12 text-left items-center">
+                    <div>
+                        <p class="text-gray-300 text-lg leading-relaxed mb-6">
+                            AUREX is not a chatbot or a simple automation tool. It is a Human–AI Operating System (HA-OS) designed to reside between your intent and the digital world's complexity.
+                        </p>
+                        <p class="text-gray-300 text-lg leading-relaxed">
+                            It serves as a permanent second brain, capturing data across all your domains to provide context-aware reasoning, long-term memory recall, and autonomous agent execution.
+                        </p>
+                    </div>
+                    <div class="glass-panel p-8 rounded-3xl border-brand-gold/20">
+                        <ul class="space-y-6">
+                            <li class="flex gap-4">
+                                <span class="text-brand-gold font-bold">01</span>
+                                <p class="text-gray-400">Long-term semantic memory that never forgets.</p>
+                            </li>
+                            <li class="flex gap-4">
+                                <span class="text-brand-gold font-bold">02</span>
+                                <p class="text-gray-400">Agentic workforce capable of executing complex tasks.</p>
+                            </li>
+                            <li class="flex gap-4">
+                                <span class="text-brand-gold font-bold">03</span>
+                                <p class="text-gray-400">Domain-agnostic reasoning across life and work.</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why AUREX Exists -->
+    <section class="py-24 relative overflow-hidden">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col lg:flex-row gap-16 items-center">
+                <div class="lg:w-1/2">
+                    <h2 class="text-3xl md:text-5xl font-display font-bold mb-8">The Crisis of Clarity</h2>
+                    <p class="text-xl text-gray-400 mb-8 italic">"We are drowning in information while starving for wisdom."</p>
+                    <div class="space-y-8">
+                        <div class="flex gap-6">
+                            <div class="h-12 w-12 shrink-0 rounded-full border border-red-500/30 flex items-center justify-center text-red-500 bg-red-500/10 font-bold">!</div>
+                            <div>
+                                <h4 class="text-white font-bold text-xl mb-2">Mental Overload</h4>
+                                <p class="text-gray-400 leading-relaxed">Constant context switching and information fragmentation erode our ability to make high-stakes decisions.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-6">
+                            <div class="h-12 w-12 shrink-0 rounded-full border border-red-500/30 flex items-center justify-center text-red-500 bg-red-500/10 font-bold">!</div>
+                            <div>
+                                <h4 class="text-white font-bold text-xl mb-2">Tool Chaos</h4>
+                                <p class="text-gray-400 leading-relaxed">We use dozens of disconnected apps, none of which communicate or understand the broader context of our goals.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:w-1/2 glass-panel p-10 rounded-3xl border-brand-gold/20 relative">
+                    <div class="absolute -top-6 -right-6 bg-brand-gold text-black px-4 py-1 rounded-full text-xs font-bold tracking-widest uppercase">The Solution</div>
+                    <h3 class="text-2xl font-display font-bold text-brand-gold mb-6">The AUREX Unified OS</h3>
+                    <p class="text-gray-300 leading-relaxed mb-6">
+                        AUREX eliminates the friction between thought and action. By unifying your data into a secure, private intelligence layer, it provides the mental space required for deep work and strategic thinking.
+                    </p>
+                    <div class="pt-6 border-t border-brand-gold/10 grid grid-cols-2 gap-4">
+                        <div class="text-center">
+                            <p class="text-3xl font-bold text-white mb-1">10x</p>
+                            <p class="text-xs uppercase tracking-widest text-gray-500">Recall Speed</p>
+                        </div>
+                        <div class="text-center">
+                            <p class="text-3xl font-bold text-white mb-1">0%</p>
+                            <p class="text-xs uppercase tracking-widest text-gray-500">Context Loss</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How AUREX Works (HHI Loop) -->
+    <section id="logic" class="py-24 bg-brand-charcoal">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl md:text-5xl font-display font-bold mb-6 text-brand-gold">The HHI Loop</h2>
+            <p class="text-gray-400 mb-20 max-w-2xl mx-auto uppercase tracking-[0.2em] text-sm">Human Intent — AI Reasoning — Human Judgment</p>
+            
+            <div class="grid md:grid-cols-5 gap-4 items-start relative">
+                <!-- Step 1 -->
+                <div class="flex flex-col items-center">
+                    <div class="w-16 h-16 rounded-2xl bg-brand-gold/10 border border-brand-gold/30 flex items-center justify-center text-brand-gold mb-4 font-bold text-xl">1</div>
+                    <h4 class="font-bold mb-2">Human Intent</h4>
+                    <p class="text-xs text-gray-500">Voice, text, or gesture inputs define the goal.</p>
+                </div>
+                <!-- Line -->
+                <div class="hidden md:flex items-center justify-center pt-8">
+                    <div class="w-full h-px bg-gradient-to-r from-brand-gold/50 to-transparent"></div>
+                </div>
+                <!-- Step 2 -->
+                <div class="flex flex-col items-center">
+                    <div class="w-16 h-16 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center text-white mb-4 font-bold text-xl">2</div>
+                    <h4 class="font-bold mb-2">AI Reasoning</h4>
+                    <p class="text-xs text-gray-500">Cross-referencing memory and domain logic.</p>
+                </div>
+                <!-- Line -->
+                <div class="hidden md:flex items-center justify-center pt-8">
+                    <div class="w-full h-px bg-gradient-to-r from-transparent to-brand-gold/50"></div>
+                </div>
+                <!-- Step 3 -->
+                <div class="flex flex-col items-center">
+                    <div class="w-16 h-16 rounded-2xl bg-brand-gold/10 border border-brand-gold/30 flex items-center justify-center text-brand-gold mb-4 font-bold text-xl">3</div>
+                    <h4 class="font-bold mb-2">Human Judgment</h4>
+                    <p class="text-xs text-gray-500">Human confirms or pivots the AI's logic path.</p>
+                </div>
+            </div>
+
+            <div class="mt-20 max-w-4xl mx-auto glass-panel p-8 rounded-3xl border-brand-gold/10">
+                <div class="flex flex-col md:flex-row justify-around gap-12">
+                    <div class="text-left">
+                        <h5 class="text-brand-gold font-bold mb-3 uppercase tracking-wider text-xs">Agent Execution</h5>
+                        <p class="text-gray-400 text-sm">Autonomous workers handle the busy work based on judged plans.</p>
+                    </div>
+                    <div class="text-left">
+                        <h5 class="text-brand-gold font-bold mb-3 uppercase tracking-wider text-xs">Continuous Feedback</h5>
+                        <p class="text-gray-400 text-sm">Every outcome feeds back into long-term memory to refine future reasoning.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Capabilities -->
+    <section id="capabilities" class="py-24">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-5xl font-display font-bold mb-16 text-center">Built for Leverage</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Cap 1 -->
+                <div class="p-8 rounded-3xl border border-white/5 hover:border-brand-gold/30 transition duration-500">
+                    <div class="h-10 w-10 bg-brand-gold/10 rounded-lg flex items-center justify-center mb-6 text-brand-gold">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4">Second Brain</h4>
+                    <p class="text-gray-400 text-sm leading-relaxed">Integrated long-term memory that connects fragments of information across years of data.</p>
+                </div>
+                <!-- Cap 2 -->
+                <div class="p-8 rounded-3xl border border-white/5 hover:border-brand-gold/30 transition duration-500">
+                    <div class="h-10 w-10 bg-brand-gold/10 rounded-lg flex items-center justify-center mb-6 text-brand-gold">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4">AI Workforce</h4>
+                    <p class="text-gray-400 text-sm leading-relaxed">Deploy specialized agents to research, plan, draft, and execute multi-step workflows while you sleep.</p>
+                </div>
+                <!-- Cap 3 -->
+                <div class="p-8 rounded-3xl border border-white/5 hover:border-brand-gold/30 transition duration-500">
+                    <div class="h-10 w-10 bg-brand-gold/10 rounded-lg flex items-center justify-center mb-6 text-brand-gold">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"></path></svg>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4">Reasoning Engine</h4>
+                    <p class="text-gray-400 text-sm leading-relaxed">Move from guessing to knowing. AUREX provides logical frameworks and clarity audits for your ideas.</p>
+                </div>
+                <!-- Cap 4 -->
+                <div class="p-8 rounded-3xl border border-white/5 hover:border-brand-gold/30 transition duration-500">
+                    <div class="h-10 w-10 bg-brand-gold/10 rounded-lg flex items-center justify-center mb-6 text-brand-gold">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4">Safe Design</h4>
+                    <p class="text-gray-400 text-sm leading-relaxed">Privacy-first architecture ensures your cognitive data remains yours, never used for training external models.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Use Cases -->
+    <section class="py-24 bg-brand-charcoal">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-5xl font-display font-bold mb-16 text-center">Applied Intelligence</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="glass-panel p-10 rounded-3xl border-white/5">
+                    <h4 class="text-brand-gold font-bold text-2xl mb-4">Work & Business</h4>
+                    <p class="text-gray-400 mb-6">Manage projects, analyze complex market data, and automate repetitive operational communication. AUREX acts as your Chief of Staff.</p>
+                    <ul class="text-sm text-gray-500 space-y-2">
+                        <li>• Strategic decision mapping</li>
+                        <li>• Automated research synthesis</li>
+                        <li>• Stakeholder management agents</li>
+                    </ul>
+                </div>
+                <div class="glass-panel p-10 rounded-3xl border-white/5">
+                    <h4 class="text-brand-gold font-bold text-2xl mb-4">Personal Mastery</h4>
+                    <p class="text-gray-400 mb-6">Organize life logistics, health tracking, and personal learning. AUREX acts as your intellectual architect and memory keeper.</p>
+                    <ul class="text-sm text-gray-500 space-y-2">
+                        <li>• Lifelong learning curriculum</li>
+                        <li>• Health & habit optimization</li>
+                        <li>• Personal finance clarity</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ethics & Safety -->
+    <section class="py-24">
+        <div class="container mx-auto px-6 text-center">
+            <div class="max-w-3xl mx-auto">
+                <h2 class="text-3xl md:text-4xl font-display font-bold mb-8">The AUREX Ethics Protocol</h2>
+                <p class="text-gray-400 text-lg mb-12">We believe AI should empower human sovereignty, not replace it. Our OS is built on four non-negotiable pillars:</p>
+                <div class="grid md:grid-cols-2 gap-8 text-left">
+                    <div class="border-l border-brand-gold pl-6">
+                        <h5 class="text-white font-bold mb-2">Human-First Control</h5>
+                        <p class="text-sm text-gray-500">The human is always the final arbiter. No action is taken without implicit or explicit judgment within the loop.</p>
+                    </div>
+                    <div class="border-l border-brand-gold pl-6">
+                        <h5 class="text-white font-bold mb-2">Cognitive Privacy</h5>
+                        <p class="text-sm text-gray-500">Your thoughts, memories, and data are encrypted. We have no access to your "Second Brain".</p>
+                    </div>
+                    <div class="border-l border-brand-gold pl-6">
+                        <h5 class="text-white font-bold mb-2">No Autonomy Without Consent</h5>
+                        <p class="text-sm text-gray-500">Agents operate within strict guardrails defined by you. There are no runaway processes or ghost-tasks.</p>
+                    </div>
+                    <div class="border-l border-brand-gold pl-6">
+                        <h5 class="text-white font-bold mb-2">Transparency of Reasoning</h5>
+                        <p class="text-sm text-gray-500">AUREX must show its work. Every output is accompanied by the logical path used to reach it.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Roadmap -->
+    <section id="roadmap" class="py-24 bg-brand-charcoal">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-5xl font-display font-bold mb-16 text-center">Roadmap to Clarity</h2>
+            <div class="max-w-4xl mx-auto relative border-l border-brand-gold/20 ml-4 md:ml-auto">
+                <!-- Present -->
+                <div class="mb-20 relative pl-10">
+                    <div class="absolute -left-3 top-0 h-6 w-6 rounded-full bg-brand-gold"></div>
+                    <h4 class="text-brand-gold font-bold text-xl mb-4">Phase 1: Foundations (Current)</h4>
+                    <p class="text-gray-400">Launch of the Core HA-OS. Deployment of long-term memory systems and the initial agentic workforce for text and data domains.</p>
+                </div>
+                <!-- Near Future -->
+                <div class="mb-20 relative pl-10">
+                    <div class="absolute -left-3 top-0 h-6 w-6 rounded-full border-2 border-brand-gold bg-brand-black"></div>
+                    <h4 class="text-white font-bold text-xl mb-4">Phase 2: Sensory Expansion (Near Future)</h4>
+                    <p class="text-gray-400">Voice-first interfaces, real-time context capture via wearable integration, and proactive reasoning updates.</p>
+                </div>
+                <!-- Long Term -->
+                <div class="relative pl-10">
+                    <div class="absolute -left-3 top-0 h-6 w-6 rounded-full border border-gray-700 bg-brand-black"></div>
+                    <h4 class="text-gray-600 font-bold text-xl mb-4">Phase 3: Embodied OS (Long Term Vision)</h4>
+                    <p class="text-gray-600">Expansion into robotics and physical environment control, creating a truly seamless bridge between human intent and physical execution.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="py-24 relative">
+        <div class="container mx-auto px-6 text-center">
+            <div class="glass-panel p-16 rounded-[40px] border-brand-gold/20 overflow-hidden relative">
+                <div class="absolute -top-24 -left-24 w-64 h-64 bg-brand-gold/5 rounded-full blur-3xl"></div>
+                <h2 class="text-4xl md:text-6xl font-display font-bold mb-8">Ready for the Next Level?</h2>
+                <p class="text-gray-400 text-lg mb-10 max-w-xl mx-auto">
+                    AUREX is currently in invite-only access to maintain quality and system performance. Secure your place in the future of human intelligence.
+                </p>
+                <div class="flex flex-col md:flex-row justify-center items-center gap-6">
+                    <a href="tel:+919550429016" class="w-full md:w-auto bg-brand-gold text-black px-12 py-5 rounded-full font-bold text-xl hover:bg-brand-goldLight transition duration-300">
+                        Join the Beta
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-white/5 bg-brand-black">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-12">
+                <div class="max-w-xs">
+                    <div class="flex items-center gap-3 mb-6">
+                        <img src="1000315436.jpg" alt="AUREX Icon" class="h-8 w-8 rounded-md">
+                        <span class="text-xl font-display font-bold text-white tracking-tight">AUREX Clarity AI</span>
+                    </div>
+                    <p class="text-gray-500 text-sm">Empowering humanity through the ultimate synergy of human intuition and AI precision.</p>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-12 text-sm">
+                    <div>
+                        <h6 class="text-white font-bold mb-4">Platform</h6>
+                        <ul class="text-gray-500 space-y-2">
+                            <li><a href="#about" class="hover:text-brand-gold">How it works</a></li>
+                            <li><a href="#capabilities" class="hover:text-brand-gold">Capabilities</a></li>
+                            <li><a href="#roadmap" class="hover:text-brand-gold">Roadmap</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h6 class="text-white font-bold mb-4">Contact</h6>
+                        <ul class="text-gray-500 space-y-2">
+                            <li><a href="tel:+919550429016" class="hover:text-brand-gold">Call: +91 9550429016</a></li>
+                            <li><a href="https://wa.me/919550429016" class="hover:text-brand-gold">WhatsApp</a></li>
+                            <li><a href="#" class="hover:text-brand-gold">Email Support</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-16 pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-gray-600 uppercase tracking-widest">
+                <p>© 2025 AUREX Clarity AI. All Rights Reserved.</p>
+                <div class="flex gap-8">
+                    <a href="#">Privacy Protocol</a>
+                    <a href="#">Terms of Use</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Buttons -->
+    <div class="fixed bottom-6 right-6 z-[100] flex flex-col gap-4">
+        <!-- Call Button -->
+        <a href="tel:+919550429016" class="floating-btn h-14 w-14 bg-white text-black rounded-full flex items-center justify-center hover:scale-110 transition active:scale-95 shadow-2xl">
+            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M20 15.5c-1.25 0-2.45-.2-3.57-.57a1.02 1.02 0 00-1.02.24l-2.2 2.2a15.045 15.045 0 01-6.59-6.59l2.2-2.21a.96.96 0 00.25-1.02c-.37-1.12-.57-2.32-.57-3.57 0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1 0 9.39 7.61 17 17 17 .55 0 1-.45 1-1v-3.5c0-.55-.45-1-1-1zM19 12h2a9 9 0 00-9-9v2c3.87 0 7 3.13 7 7zm-4 0h2a5 5 0 00-5-5v2c1.66 0 3 1.34 3 3z"></path></svg>
+        </a>
+        <!-- WhatsApp Button -->
+        <a href="https://wa.me/919550429016" target="_blank" class="floating-btn h-14 w-14 bg-[#25D366] text-white rounded-full flex items-center justify-center hover:scale-110 transition active:scale-95 shadow-2xl">
+            <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662c1.72.94 3.659 1.437 5.63 1.438h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"></path></svg>
+        </a>
+    </div>
+
+    <script>
+        // Smooth transitions and revealing elements on scroll can be added here
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = { threshold: 0.1 };
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('opacity-100');
+                        entry.target.classList.remove('opacity-0', 'translate-y-10');
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('section').forEach(section => {
+                section.classList.add('transition-all', 'duration-1000', 'transform');
+            });
+        });
+    </script>
+</body>
+</html>
